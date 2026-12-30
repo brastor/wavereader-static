@@ -1,0 +1,501 @@
+ticker,name,name_en,market,sector,sector_code
+196170,알테오젠,Alteogen,KOSDAQ,바이오,G352010
+086520,에코프로,ECOPRO,KOSDAQ,화학,G201010
+247540,에코프로비엠,ECOPROBM,KOSDAQ,화학,G201010
+036930,주성엔지니어링,JEL,KOSDAQ,,
+277810,레인보우로보틱스,Rainbow Robotics,KOSDAQ,Industrials,
+240810,원익IPS,WONIK IPS,KOSDAQ,Technology,
+039030,이오테크닉스,EO Technics,KOSDAQ,반도체장비,G451010
+058470,리노공업,LEENO,KOSDAQ,Technology,
+222800,심텍,SIMMTECH,KOSDAQ,Technology,
+066970,엘앤에프,L&F,KOSDAQ,화학,G201010
+108490,로보티즈,ROBOTIS,KOSDAQ,Technology,
+403870,HPSP,,KOSDAQ,,
+028300,HLB,HLB,KOSDAQ,Healthcare,
+095340,ISC,ISC,KOSDAQ,,
+440110,파두,,KOSDAQ,,
+000250,삼천당제약,SCD,KOSDAQ,제약,G352020
+298380,에이비엘바이오,ABL Bio,KOSDAQ,바이오,G352010
+319660,피에스케이,PSK,KOSDAQ,Technology,
+214450,파마리서치,PharmaResearch,KOSDAQ,바이오,G352010
+087010,펩트론,PEPTRON,KOSDAQ,,
+131290,티에스이,TSE,KOSDAQ,,
+031980,피에스케이홀딩스,PSK HOLDINGS,KOSDAQ,,
+141080,리가켐바이오,LCB,KOSDAQ,Healthcare,
+084370,유진테크,Eugenetech,KOSDAQ,,
+064760,티씨케이,TCK,KOSDAQ,반도체소재,G451010
+095610,테스,TES,KOSDAQ,반도체장비,G451010
+145020,휴젤,Hugel,KOSDAQ,바이오,G352010
+257720,실리콘투,Silicon2,KOSDAQ,화장품유통,
+310210,보로노이,VRNI,KOSDAQ,Healthcare,
+080220,제주반도체,JSC,KOSDAQ,,
+357780,솔브레인,Soulbrain,KOSDAQ,반도체소재,G451010
+032820,우리기술,"WooriTG, Inc.",KOSDAQ,,
+319400,현대무벡스,HYUNDAI MOVEX,KOSDAQ,Financial Services,
+067310,하나마이크론,Hana Micron,KOSDAQ,,
+178320,서진시스템,SEOJIN SYSTEM,KOSDAQ,Technology,
+010170,대한광통신,TaihanFiberoptics,KOSDAQ,Technology,
+263750,펄어비스,PearlAbyss,KOSDAQ,게임,G502030
+347850,디앤디파마텍,D&D Pharmatech,KOSDAQ,Healthcare,
+140410,메지온,Mezzion Pharma,KOSDAQ,,
+0009K0,에임드바이오,Aimed Bio,KOSDAQ,Healthcare,
+005290,동진쎄미켐,DONGJIN,KOSDAQ,Basic Materials,
+058610,에스피지,SPG,KOSDAQ,,
+226950,올릭스,OliX,KOSDAQ,Healthcare,
+083650,비에이치아이,BHI,KOSDAQ,전자부품,G451020
+214150,클래시스,CLASSYS,KOSDAQ,의료기기,G352030
+098460,고영,Koh Young,KOSDAQ,Technology,
+237690,에스티팜,ST Pharm,KOSDAQ,바이오,G352010
+041510,에스엠,SME,KOSDAQ,엔터,G502040
+089030,테크윙,Techwing,KOSDAQ,Technology,
+030530,원익홀딩스,WONIK HOLDINGS,KOSDAQ,Industrials,
+140860,파크시스템스,Park Systems,KOSDAQ,Technology,
+068760,셀트리온제약,Celltrionph,KOSDAQ,Healthcare,
+131970,두산테스나,DOOSAN TESNA,KOSDAQ,반도체,G451010
+060370,LS마린솔루션,LS Marine Solution,KOSDAQ,,
+096530,씨젠,SEEGENE,KOSDAQ,바이오,G352010
+007390,네이처셀,NATURECELL,KOSDAQ,,
+322000,HD현대에너지솔루션,"322000.KQ,0P0001IRD8,73522",KOSDAQ,기계,G201040
+323280,태성,TAESUNG,KOSDAQ,Industrials,
+183300,코미코,KoMiCo,KOSDAQ,Technology,
+950160,코오롱티슈진,"950160.KS,0P0001C1UQ,532978",KOSDAQ,바이오,G352010
+035900,JYP Ent.,JYP Ent.,KOSDAQ,엔터,G502040
+078600,대주전자재료,DAEJOO,KOSDAQ,전자소재,G201010
+218410,RFHIC,RFHIC,KOSDAQ,,
+043260,성호전자,SUNGHO,KOSDAQ,,
+039200,오스코텍,OCT Inc.,KOSDAQ,의료기기,G352030
+089970,브이엠,VM,KOSDAQ,Technology,
+290650,엘앤씨바이오,L&C BIO,KOSDAQ,Healthcare,
+204270,제이앤티씨,JNTC,KOSDAQ,Technology,
+241710,코스메카코리아,COSMECCA KOREA,KOSDAQ,Consumer Defensive,
+003380,하림지주,Harim Holdings,KOSDAQ,Consumer Defensive,
+082920,비츠로셀,VITCELL,KOSDAQ,,
+420770,기가비스,,KOSDAQ,,
+437730,삼현,,KOSDAQ,,
+127120,제이에스링크,JS Link,KOSDAQ,Healthcare,
+036540,SFA반도체,SFASemicon,KOSDAQ,Technology,
+475830,오름테라퓨틱,,KOSDAQ,,
+195940,HK이노엔,HK inno.N,KOSDAQ,Healthcare,
+166090,하나머티리얼즈,Hana Materials,KOSDAQ,Technology,
+347700,스피어,Sphere,KOSDAQ,Healthcare,
+293490,카카오게임즈,Kakao Games,KOSDAQ,게임,G502030
+232140,와이씨,YCC,KOSDAQ,Technology,
+101490,에스앤에스텍,S&S TECH,KOSDAQ,,
+014620,성광벤드,SKB,KOSDAQ,Industrials,
+036830,솔브레인홀딩스,Soulbrain Holdings,KOSDAQ,Basic Materials,
+056190,에스에프에이,SFA,KOSDAQ,Industrials,
+458870,씨어스,,KOSDAQ,,
+356860,티엘비,TLB,KOSDAQ,Technology,
+086450,동국제약,DongKook Pharm,KOSDAQ,,
+079160,CJ CGV,"079160.KQ,0P0000C9WY,215759",KOSDAQ,엔터,G502040
+100790,미래에셋벤처투자,Mirae Asset Venture,KOSDAQ,,
+065350,신성델타테크,SSDELTATECH,KOSDAQ,Industrials,
+083450,GST,GST,KOSDAQ,,
+491000,리브스메드,,KOSDAQ,,
+119850,지엔씨에너지,GNCENERGY,KOSDAQ,Industrials,
+252990,샘씨엔에스,SEMCNS,KOSDAQ,Technology,
+445680,큐리옥스바이오시스템즈,,KOSDAQ,,
+388720,유일로보틱스,,KOSDAQ,,
+115180,큐리언트,Qurient,KOSDAQ,반도체장비,G451010
+031330,에스에이엠티,SAMT,KOSDAQ,Technology,
+213420,덕산네오룩스,DUK SAN NEOLUX,KOSDAQ,Technology,
+005930,삼성전자,SamsungElec,KOSPI,반도체,G451010
+000660,SK하이닉스,SK hynix,KOSPI,반도체,G451010
+402340,SK스퀘어,,KOSPI,,
+009150,삼성전기,SamsungElecMech,KOSPI,전자부품,G451020
+373220,LG에너지솔루션,LG Energy Solution,KOSPI,전기장비,G451020
+005380,현대차,HyundaiMtr,KOSPI,자동차,G402010
+207940,삼성바이오로직스,SAMSUNG BIOLOGICS,KOSPI,바이오,G352010
+032830,삼성생명,SAMSUNG LIFE,KOSPI,보험,G401020
+028260,삼성물산,SAMSUNG C&T,KOSPI,지주회사,G402030
+105560,KB금융,KBFinancialGroup,KOSPI,은행,G401010
+034020,두산에너빌리티,Doosan Enerbility,KOSPI,기계,G201040
+012450,한화에어로스페이스,HANWHA AEROSPACE,KOSPI,방산,G201050
+055550,신한지주,ShinhanGroup,KOSPI,은행,G401010
+000270,기아,KIA CORP.,KOSPI,자동차,G402010
+329180,HD현대중공업,HD HYUNDAI HEAVY INDUSTRIES,KOSPI,조선,G201050
+006400,삼성SDI,"SAMSUNG SDI CO.,LTD.",KOSPI,전자부품,G451020
+034730,SK,SK,KOSPI,지주회사,G402030
+068270,셀트리온,Celltrion,KOSPI,바이오,G352010
+012330,현대모비스,Mobis,KOSPI,자동차부품,G402020
+086790,하나금융지주,HANAFINANCIALGR,KOSPI,은행,G401010
+066570,LG전자,LGELECTRONICS,KOSPI,전자,G452010
+035420,NAVER,NAVER,KOSPI,인터넷,G502030
+010120,LS ELECTRIC,LS ELECTRIC,KOSPI,전기장비,G201040
+000810,삼성화재,SamsungF&MIns,KOSPI,보험,G401020
+298040,효성중공업,HYOSUNG HEAVY,KOSPI,전기장비,G201040
+267260,HD현대일렉트릭,,KOSPI,,
+005490,POSCO홀딩스,POSCO Holdings,KOSPI,철강,G201020
+042660,한화오션,Hanwha Ocean,KOSPI,조선,G201050
+069500,KODEX 200,KODEX 200,KOSPI,ETF,ETF
+096770,SK이노베이션,SK Innovation,KOSPI,정유,G201030
+010130,고려아연,KOREA ZINC,KOSPI,비철금속,G201020
+316140,우리금융지주,WooriFinancialGroup,KOSPI,은행,G401010
+009540,HD한국조선해양,HDKSOE,KOSPI,조선,G201050
+042700,한미반도체,,KOSPI,,
+000150,두산,DOOSAN,KOSPI,지주회사,G402030
+138040,메리츠금융지주,Meritz Financial,KOSPI,금융,G401010
+015760,한국전력,KEPCO,KOSPI,전력,G551010
+051910,LG화학,LGCHEM,KOSPI,화학,G201010
+011200,HMM,HMM,KOSPI,해운,G203010
+017670,SK텔레콤,SKTelecom,KOSPI,통신,G501010
+267250,HD현대,HD HYUNDAI,KOSPI,지주회사,G402030
+006800,미래에셋증권,MIRAE ASSET SEC,KOSPI,증권,G401030
+010140,삼성중공업,SamsungHvyInd,KOSPI,조선,G201050
+003550,LG,LG Corp.,KOSPI,지주회사,G402030
+018260,삼성에스디에스,SAMSUNG SDS,KOSPI,IT서비스,G502010
+033780,KT&G,KT&G,KOSPI,식품,G302010
+010950,S-Oil,S-Oil,KOSPI,정유,G201030
+003670,포스코퓨처엠,POSCO FUTURE M,KOSPI,화학,G201010
+024110,기업은행,IBK,KOSPI,은행,G401010
+035720,카카오,Kakao,KOSPI,인터넷,G502030
+086280,현대글로비스,,KOSPI,,
+079550,LIG디펜스앤에어로스페이스,LIG Defense&Aerospace,KOSPI,방산,G201050
+000720,현대건설,HyundaiEng&Const,KOSPI,건설,G201060
+272210,한화시스템,HANWHA SYSTEMS,KOSPI,방산,G201050
+064350,현대로템,,KOSPI,,
+278470,에이피알,,KOSPI,,
+011070,LG이노텍,LG Innotek,KOSPI,전자부품,G451020
+030200,KT,KT,KOSPI,통신,G501010
+047810,한국항공우주,KOREA AEROSPACE,KOSPI,방산,G201050
+005830,DB손해보험,DB INSURANCE,KOSPI,보험,G401020
+078930,GS,GS,KOSPI,지주회사,G402030
+003490,대한항공,KAL,KOSPI,항공,G203020
+307950,현대오토에버,HyundaiAutoever,KOSPI,IT서비스,G502010
+071050,한국금융지주,KIH,KOSPI,금융,G401010
+443060,HD현대마린솔루션,,KOSPI,,
+323410,카카오뱅크,,KOSPI,,
+047050,포스코인터내셔널,POSCO INTERNATIONAL,KOSPI,무역,G402030
+006260,LS,LS,KOSPI,지주회사,G402030
+028050,삼성E&A,SamsungE&A,KOSPI,건설,G201060
+005940,NH투자증권,NHIS,KOSPI,증권,G401030
+259960,크래프톤,KRAFTON,KOSPI,게임,G502030
+003230,삼양식품,SamyangFood,KOSPI,식품,G302010
+180640,한진칼,HANJINKAL,KOSPI,지주회사,G402030
+007660,이수페타시스,,KOSPI,,
+047040,대우건설,DWEC,KOSPI,건설,G201060
+090430,아모레퍼시픽,AMOREPACIFIC,KOSPI,화장품,G302020
+161390,한국타이어앤테크놀로지,HANKOOK TIRE & TECHNOLOGY,KOSPI,타이어,G402020
+016360,삼성증권,SamsungSecu,KOSPI,증권,G401030
+000500,가온전선,,KOSPI,,
+000880,한화,Hanwha,KOSPI,방산,G201050
+352820,하이브,HYBE,KOSPI,엔터,G502040
+039490,키움증권,KIWOOM,KOSPI,증권,G401030
+064400,LG씨엔에스,,KOSPI,,
+021240,코웨이,COWAY,KOSPI,생활가전,G252010
+009830,한화솔루션,HANWHA SOLUTIONS,KOSPI,화학,G201010
+267270,HD건설기계,,KOSPI,,
+377300,카카오페이,kakaopay,KOSPI,핀테크,G502030
+326030,SK바이오팜,SKBP,KOSPI,바이오,G352010
+032640,LG유플러스,LG Uplus,KOSPI,통신,G501010
+128940,한미약품,HanmiPharm,KOSPI,제약,G352020
+241560,두산밥캣,Doosan Bobcat,KOSPI,기계,G201040
+062040,산일전기,,KOSPI,,
+175330,JB금융지주,,KOSPI,,
+001440,대한전선,,KOSPI,,
+000100,유한양행,Yuhan,KOSPI,제약,G352020
+052690,한전기술,KEPCO E&C,KOSPI,전력서비스,G551010
+029780,삼성카드,SAMSUNG CARD,KOSPI,카드,G401010
+088350,한화생명,HANWHA LIFE,KOSPI,보험,G401020
+353200,대덕전자,,KOSPI,,
+000990,DB하이텍,DB HiTek,KOSPI,반도체,G451010
+138930,BNK금융지주,BNK Financial Group,KOSPI,은행,G401010
+271560,오리온,ORION,KOSPI,식품,G302010
+088980,맥쿼리인프라,,KOSPI,,
+454910,두산로보틱스,,KOSPI,,
+011790,SKC,SKC,KOSPI,화학,G201010
+004020,현대제철,HYUNDAI STEEL,KOSPI,철강,G201020
+036570,NC,NC,KOSPI,게임,G502030
+034220,LG디스플레이,LG Display,KOSPI,디스플레이,G451030
+051900,LG생활건강,LG H&H,KOSPI,생활용품,G302020
+001450,현대해상,Hyundai M&F INS,KOSPI,보험,G401020
+002380,KCC,KCC,KOSPI,화학,G201010
+010060,OCI홀딩스,,KOSPI,,
+082740,한화엔진,Hanwha Engine,KOSPI,기계,G201040
+008930,한미사이언스,Hanmi Science,KOSPI,제약,G352020
+001040,CJ,CJ,KOSPI,지주회사,G402030
+018880,한온시스템,Hanon Systems,KOSPI,자동차부품,G402020
+004170,신세계,Shinsegae,KOSPI,유통,G255010
+012510,더존비즈온,,KOSPI,,
+103590,일진전기,,KOSPI,,
+036460,한국가스공사,Kogas,KOSPI,가스,G551010
+022100,포스코DX,,KOSPI,,
+161890,한국콜마,,KOSPI,,
+336260,두산퓨얼셀,,KOSPI,,
+375500,DL이앤씨,,KOSPI,,
+111770,영원무역,Youngone Corp,KOSPI,의류,G252020
+028670,팬오션,,KOSPI,,
+011780,금호석유화학,KumhoPetrochem,KOSPI,화학,G201010
+006360,GS건설,GS E&C,KOSPI,건설,G201060
+023530,롯데쇼핑,LOTTE SHOPPING,KOSPI,유통,G255010
+035250,강원랜드,,KOSPI,,
+012750,에스원,,KOSPI,,
+031210,서울보증보험,,KOSPI,,
+192820,코스맥스,COSMAX,KOSPI,화장품,G302020
+302440,SK바이오사이언스,,KOSPI,,
+017800,현대엘리베이터,Hyundai Elevator,KOSPI,기계,G201040
+251270,넷마블,Netmarble,KOSPI,게임,G502030
+139130,iM금융지주,,KOSPI,,
+011170,롯데케미칼,LOTTE CHEMICAL Corp,KOSPI,화학,G201010
+009420,한올바이오파마,HANALL BIOPHARMA,KOSPI,제약,G352020
+097950,CJ제일제당,CJ CheilJedang,KOSPI,식품,G302010
+007340,DN오토모티브,,KOSPI,,
+004800,효성,Hyosung,KOSPI,지주회사,G402030
+450080,에코프로머티,,KOSPI,,
+085620,미래에셋생명,,KOSPI,,
+003690,코리안리,Korean Re,KOSPI,보험,G401020
+282330,BGF리테일,,KOSPI,,
+026960,동서,DONGSUH,KOSPI,식품,G302010
+004370,농심,Nongshim,KOSPI,식품,G302010
+004990,롯데지주,LOTTE,KOSPI,지주회사,G402030
+383220,F&F,F&F,KOSPI,의류,G252020
+489790,한화비전,,KOSPI,,
+001720,신영증권,,KOSPI,,
+005850,에스엘,SLCORP,KOSPI,자동차부품,G402020
+000240,한국앤컴퍼니,HANKOOK & COMPANY,KOSPI,타이어,G402020
+204320,HL만도,,KOSPI,,
+005440,현대지에프홀딩스,,KOSPI,,
+018670,SK가스,,KOSPI,,
+279570,케이뱅크,,KOSPI,,
+214370,케어젠,"214370.KS,0P000170S2,112852",KOSPI,바이오,G352010
+009970,영원무역홀딩스,,KOSPI,,
+483650,달바글로벌,,KOSPI,,
+103140,풍산,POONGSAN,KOSPI,비철금속,G201020
+073240,금호타이어,KUMHOTIRE,KOSPI,타이어,G402020
+051600,한전KPS,KEPCO KPS,KOSPI,전력서비스,G551010
+014680,한솔케미칼,Hanchem,KOSPI,화학,G201010
+030000,제일기획,CheilWorldwide,KOSPI,광고,G502020
+020150,롯데에너지머티리얼즈,LOTTE ENERGY MATERIALS Corp,KOSPI,전자소재,G201010
+112610,씨에스윈드,CSWIND,KOSPI,기계,G201040
+069960,현대백화점,HYUNDAIDEPTST,KOSPI,유통,G255010
+081660,미스토홀딩스,,KOSPI,,
+007070,GS리테일,GS Retail,KOSPI,유통,G255010
+139480,이마트,emart,KOSPI,유통,G255010
+457190,이수스페셜티케미컬,,KOSPI,,
+002790,아모레퍼시픽홀딩스,AMOREPACIFIC Holdings,KOSPI,화장품,G302020
+181710,NHN,,KOSPI,,
+462870,시프트업,,KOSPI,,
+439260,대한조선,,KOSPI,,
+089860,롯데렌탈,,KOSPI,,
+475150,SK이터닉스,,KOSPI,,
+071970,HD현대마린엔진,,KOSPI,,
+023590,다우기술,,KOSPI,,
+006040,동원산업,,KOSPI,,
+120110,코오롱인더,KOLON IND,KOSPI,화학,G201010
+000120,CJ대한통운,CJ LOGISTICS,KOSPI,물류,G203010
+012630,HDC,,KOSPI,,
+020560,아시아나항공,,KOSPI,,
+008770,호텔신라,HtlShilla,KOSPI,레저,G252030
+395400,SK리츠,,KOSPI,,
+011210,현대위아,,KOSPI,,
+294870,IPARK현대산업개발,IPARK-DVP,KOSPI,건설,G201060
+001120,LX인터내셔널,LX INT,KOSPI,무역,G402030
+001800,오리온홀딩스,ORION Holdings,KOSPI,지주회사,G402030
+006280,녹십자,,KOSPI,,
+001430,세아베스틸지주,SBHC,KOSPI,철강,G201020
+229640,LS에코에너지,,KOSPI,,
+298020,효성티앤씨,,KOSPI,,
+361610,SK아이이테크놀로지,SK ie technology,KOSPI,화학,G201010
+097230,HJ중공업,,KOSPI,,
+281820,케이씨텍,KCTECH,KOSPI,반도체장비,G451010
+093370,후성,FOOSUNG,KOSPI,화학,G201010
+NVDA,NVIDIA Corp,NVIDIA Corporation,NASDAQ,,
+GOOGL,Alphabet Inc Class A,Alphabet Inc.,NASDAQ,,
+GOOG,Alphabet Inc Class C,Alphabet Inc.,NASDAQ,,
+AAPL,Apple Inc,Apple Inc.,NASDAQ,,
+MSFT,Microsoft Corp,Microsoft Corporation,NASDAQ,,
+AMZN,Amazon.com Inc,"Amazon.com, Inc.",NASDAQ,,
+AVGO,Broadcom Inc,Broadcom Inc.,NASDAQ,,
+META,Meta Platforms Inc,"Meta Platforms, Inc.",NASDAQ,,
+TSLA,Tesla Inc,"Tesla, Inc.",NASDAQ,,
+WMT,Walmart Inc,Walmart Inc.,NASDAQ,,
+MU,Micron Technology Inc,"Micron Technology, Inc.",NASDAQ,,
+ASML,ASML Holding NV ADR,ASML Holding N.V. - New York Re,NASDAQ,,
+AMD,Advanced Micro Devices Inc,"Advanced Micro Devices, Inc.",NASDAQ,,
+COST,Costco Wholesale Corp,Costco Wholesale Corporation,NASDAQ,,
+NFLX,Netflix Inc,"Netflix, Inc.",NASDAQ,,
+CSCO,Cisco Systems Inc,"Cisco Systems, Inc.",NASDAQ,,
+PLTR,Palantir Technologies Inc,Palantir Technologies Inc.,NASDAQ,,
+INTC,Intel Corp,Intel Corporation,NASDAQ,,
+LRCX,Lam Research Corp,Lam Research Corporation,NASDAQ,,
+AMAT,Applied Materials Inc,"Applied Materials, Inc.",NASDAQ,,
+TXN,Texas Instruments Inc,Texas Instruments Incorporated,NASDAQ,,
+KLAC,KLA Corp,KLA Corporation,NASDAQ,,
+LIN,Linde PLC,Linde plc,NASDAQ,,
+ARM,Arm Holdings PLC ADR,Arm Holdings plc,NASDAQ,,
+TMUS,T-Mobile US Inc,"T-Mobile US, Inc.",NASDAQ,,
+PEP,PepsiCo Inc,"Pepsico, Inc.",NASDAQ,,
+ADI,Analog Devices Inc,"Analog Devices, Inc.",NASDAQ,,
+AMGN,Amgen Inc,Amgen Inc.,NASDAQ,,
+ISRG,Intuitive Surgical Inc,"Intuitive Surgical, Inc.",NASDAQ,,
+GILD,Gilead Sciences Inc,"Gilead Sciences, Inc.",NASDAQ,,
+SHOP,Shopify Inc,Shopify Inc.,NASDAQ,,
+APP,Applovin Corp,Applovin Corporation,NASDAQ,,
+MRVL,Marvell Technology Inc,"Marvell Technology, Inc.",NASDAQ,,
+QCOM,Qualcomm Inc,QUALCOMM Incorporated,NASDAQ,,
+SNDK,Sandisk Corp,Sandisk Corporation,NASDAQ,,
+PANW,Palo Alto Networks Inc,"Palo Alto Networks, Inc.",NASDAQ,,
+WDC,Western Digital Corp,Western Digital Corporation,NASDAQ,,
+PDD,PDD Holdings Inc ADR,PDD Holdings Inc.,NASDAQ,,
+BKNG,Booking Holdings Inc,Booking Holdings Inc. Common St,NASDAQ,,
+HON,Honeywell International Inc,Honeywell International Inc.,NASDAQ,,
+STX,Seagate Technology Holdings PLC,Seagate Technology Holdings PLC,NASDAQ,,
+IBKR,Interactive Brokers Group Inc,"Interactive Brokers Group, Inc.",NASDAQ,,
+CMCSA,Comcast Corp,Comcast Corporation,NASDAQ,,
+SNY,Sanofi SA ADR,Sanofi,NASDAQ,,
+SBUX,Starbucks Corp,Starbucks Corporation,NASDAQ,,
+CRWD,CrowdStrike Holdings Inc,"CrowdStrike Holdings, Inc.",NASDAQ,,
+VRTX,Vertex Pharmaceuticals Inc,Vertex Pharmaceuticals Incorpor,NASDAQ,,
+EQIX,Equinix Inc,"Equinix, Inc.",NASDAQ,,
+INTU,Intuit Inc,Intuit Inc.,NASDAQ,,
+CEG,Constellation Energy Corp,Constellation Energy Corporatio,NASDAQ,,
+CME,CME Group Inc,CME Group Inc.,NASDAQ,,
+MAR,Marriott International Inc,Marriott International,NASDAQ,,
+ADBE,Adobe Inc,Adobe Inc.,NASDAQ,,
+MELI,MercadoLibre Inc,"MercadoLibre, Inc.",NASDAQ,,
+SNPS,Synopsys Inc,"Synopsys, Inc.",NASDAQ,,
+CDNS,Cadence Design Systems Inc,"Cadence Design Systems, Inc.",NASDAQ,,
+ABNB,Airbnb Inc,"Airbnb, Inc.",NASDAQ,,
+CSX,CSX Corp,CSX Corporation,NASDAQ,,
+REGN,Regeneron Pharmaceuticals Inc,"Regeneron Pharmaceuticals, Inc.",NASDAQ,,
+ADP,Automatic Data Processing Inc,"Automatic Data Processing, Inc.",NASDAQ,,
+TSM,Taiwan Semiconductor Manufacturing Co Ltd ADR,Taiwan Semiconductor Manufactur,NYSE,,
+JPM,JPMorgan Chase & Co,JP Morgan Chase & Co.,NYSE,,
+LLY,Eli Lilly and Co,Eli Lilly and Company,NYSE,,
+XOM,Exxon Mobil Corp,Exxon Mobil Corporation,NYSE,,
+V,Visa Inc,Visa Inc.,NYSE,,
+JNJ,Johnson & Johnson,Johnson & Johnson,NYSE,,
+ORCL,Oracle Corp,Oracle Corporation,NYSE,,
+MA,Mastercard Inc,Mastercard Incorporated,NYSE,,
+CAT,Caterpillar Inc,"Caterpillar, Inc.",NYSE,,
+BAC,Bank of America Corp,Bank of America Corporation,NYSE,,
+CVX,Chevron Corp,Chevron Corporation,NYSE,,
+ABBV,AbbVie Inc,AbbVie Inc.,NYSE,,
+PG,Procter & Gamble Co,Procter & Gamble Company (The),NYSE,,
+HD,Home Depot Inc,"Home Depot, Inc. (The)",NYSE,,
+KO,Coca-Cola Co,Coca-Cola Company (The),NYSE,,
+BABA,Alibaba Group Holding Ltd ADR,Alibaba Group Holding Limited,NYSE,,
+UNH,UnitedHealth Group Inc,UnitedHealth Group Incorporated,NYSE,,
+HSBC,HSBC Holdings PLC ADR,"HSBC Holdings, plc.",NYSE,,
+GEV,GE Vernova Inc,GE Vernova Inc.,NYSE,,
+MS,Morgan Stanley,Morgan Stanley,NYSE,,
+AZN,AstraZeneca PLC,AstraZeneca PLC,NYSE,,
+GE,General Electric Co,GE Aerospace,NYSE,,
+NVS,Novartis AG ADR,Novartis AG,NYSE,,
+MRK,Merck & Co Inc,"Merck & Company, Inc.",NYSE,,
+GS,Goldman Sachs Group Inc,"Goldman Sachs Group, Inc. (The)",NYSE,,
+PM,Philip Morris International Inc,Philip Morris International Inc,NYSE,,
+TM,Toyota Motor Corp ADR,Toyota Motor Corporation,NYSE,,
+SHEL,Shell PLC ADR,Shell PLC,NYSE,,
+WFC,Wells Fargo & Co,Wells Fargo & Company,NYSE,,
+RY,Royal Bank of Canada,Royal Bank Of Canada,NYSE,,
+RTX,RTX Corp,RTX Corporation,NYSE,,
+C,Citigroup Inc,"Citigroup, Inc.",NYSE,,
+AXP,American Express Co,American Express Company,NYSE,,
+ANET,Arista Networks Inc,"Arista Networks, Inc.",NYSE,,
+IBM,International Business Machines Corp,International Business Machines,NYSE,,
+MCD,McDonald's Corp,McDonald's Corporation,NYSE,,
+BHP,BHP Group Ltd ADR,BHP Group Limited,NYSE,,
+NEE,Nextera Energy Inc,"NextEra Energy, Inc.",NYSE,,
+VZ,Verizon Communications Inc,Verizon Communications Inc.,NYSE,,
+MUFG,Mitsubishi UFJ Financial Group Inc ADR,"Mitsubishi UFJ Financial Group,",NYSE,,
+SAP,SAP SE ADR,SAP  SE,NYSE,,
+TTE,TotalEnergies SE,TotalEnergies SE,NYSE,,
+APH,Amphenol Corp,Amphenol Corporation,NYSE,,
+T,AT&T Inc,AT&T Inc.,NYSE,,
+DIS,Walt Disney Co,Walt Disney Company (The),NYSE,,
+BA,Boeing Co,Boeing Company (The),NYSE,,
+TD,Toronto-Dominion Bank,Toronto Dominion Bank (The),NYSE,,
+TJX,TJX Companies Inc,"TJX Companies, Inc. (The)",NYSE,,
+SAN,Banco Santander SA ADR,"Banco Santander, S.A. Sponsored",NYSE,,
+NVO,Novo Nordisk A/S ADR,Novo Nordisk A/S,NYSE,,
+TMO,Thermo Fisher Scientific Inc,Thermo Fisher Scientific Inc,NYSE,,
+ETN,Eaton Corporation PLC,"Eaton Corporation, PLC",NYSE,,
+BLK,BlackRock Inc,"BlackRock, Inc.",NYSE,,
+RIO,Rio Tinto PLC ADR,Rio Tinto Plc,NYSE,,
+DE,Deere & Co,Deere & Company,NYSE,,
+ABT,Abbott Laboratories,Abbott Laboratories,NYSE,,
+UNP,Union Pacific Corp,Union Pacific Corporation,NYSE,,
+SCHW,Charles Schwab Corp,Charles Schwab Corporation (The,NYSE,,
+UBER,Uber Technologies Inc,"Uber Technologies, Inc.",NYSE,,
+SCCO,Southern Copper Corp,Southern Copper Corporation,NYSE,,
+COP,ConocoPhillips,ConocoPhillips,NYSE,,
+PFE,Pfizer Inc,"Pfizer, Inc.",NYSE,,
+WELL,Welltower Inc,Welltower Inc.,NYSE,,
+GLW,Corning Inc,Corning Incorporated,NYSE,,
+CRM,Salesforce Inc,"Salesforce, Inc.",NYSE,,
+BUD,Anheuser-Busch Inbev SA ADR,Anheuser-Busch Inbev SA Sponsor,NYSE,,
+DELL,Dell Technologies Inc,Dell Technologies Inc.,NYSE,,
+LOW,Lowe's Companies Inc,"Lowe's Companies, Inc.",NYSE,,
+PBR,Petroleo Brasileiro ADR Reptg 2,Petroleo Brasileiro S.A. Petrob,NYSE,,
+PLD,Prologis Inc,"Prologis, Inc.",NYSE,,
+HDB,HDFC Bank Ltd ADR,HDFC Bank Limited,NYSE,,
+SPGI,S&P Global Inc,S&P Global Inc.,NYSE,,
+SMFG,Sumitomo Mitsui Financial Group  Inc ADR,Sumitomo Mitsui Financial Group,NYSE,,
+CB,Chubb Limited,Chubb Limited,NYSE,,
+UBS,UBS Group AG,UBS Group AG Registered,NYSE,,
+DHR,Danaher Corp,Danaher Corporation,NYSE,,
+SYK,Stryker Corp,Stryker Corporation,NYSE,,
+UL,Unilever PLC ADR,Unilever PLC,NYSE,,
+BTI,British American Tobacco plc ADR,British American Tobacco  Indus,NYSE,,
+PH,Parker-Hannifin Corp,Parker-Hannifin Corporation,NYSE,,
+VRT,Vertiv Holdings Co,"Vertiv Holdings, LLC",NYSE,,
+LMT,Lockheed Martin Corp,Lockheed Martin Corporation,NYSE,,
+BBVA,Banco Bilbao Vizcaya Argentaria SA ADR,Banco Bilbao Vizcaya Argentaria,NYSE,,
+SONY,Sony Group Corp ADR,Sony Group Corporation,NYSE,,
+BMY,Bristol-Myers Squibb Co,Bristol-Myers Squibb Company,NYSE,,
+COF,Capital One Financial Corp,Capital One Financial Corporati,NYSE,,
+PGR,Progressive Corp,Progressive Corporation (The),NYSE,,
+NEM,Newmont Corporation,Newmont Corporation,NYSE,,
+BP,BP PLC ADR,BP p.l.c.,NYSE,,
+ENB,Enbridge Inc,Enbridge Inc,NYSE,,
+GSK,GSK plc ADR,GSK plc,NYSE,,
+MO,Altria Group Inc,"Altria Group, Inc.",NYSE,,
+ACN,Accenture PLC,Accenture plc,NYSE,,
+TT,Trane Technologies PLC,Trane Technologies plc,NYSE,,
+MDT,Medtronic PLC,Medtronic plc.,NYSE,,
+BMO,Bank of Montreal,Bank Of Montreal,NYSE,,
+HCA,HCA Healthcare Inc,"HCA Healthcare, Inc.",NYSE,,
+IBN,ICICI Bank Ltd ADR,ICICI Bank Limited,NYSE,,
+SO,Southern Co,Southern Company (The),NYSE,,
+SPOT,Spotify Technology SA,Spotify Technology S.A.,NYSE,,
+MCK,McKesson Corp,McKesson Corporation,NYSE,,
+BN,Brookfield Corp,Brookfield Corporation,NYSE,,
+CVS,CVS Health Corp,CVS Health Corporation,NYSE,,
+AEM,Agnico Eagle Mines Ltd,Agnico Eagle Mines Limited,NYSE,,
+HWM,Howmet Aerospace Inc,Howmet Aerospace Inc.,NYSE,,
+MFG,Mizuho Financial Group Inc ADR,"Mizuho Financial Group, Inc. Sp",NYSE,,
+CM,Canadian Imperial Bank of Commerce,Canadian Imperial Bank of Comme,NYSE,,
+DUK,Duke Energy Corp,Duke Energy Corporation (Holdin,NYSE,,
+ITUB,Itau Unibanco Holding SA ADR,Itau Unibanco Banco Holding SA,NYSE,,
+BSX,Boston Scientific Corp,Boston Scientific Corporation,NYSE,,
+EQNR,Equinor ASA ADR,Equinor ASA,NYSE,,
+KKR,KKR & Co Inc,KKR & Co. Inc.,NYSE,,
+PWR,Quanta Services Inc,"Quanta Services, Inc.",NYSE,,
+BX,Blackstone Inc,Blackstone Inc.,NYSE,,
+CNQ,Canadian Natural Resources Ltd,Canadian Natural Resources Limi,NYSE,,
+FDX,FedEx Corp,FedEx Corporation,NYSE,,
+BNS,Bank of Nova Scotia,Bank Nova Scotia Halifax Pfd 3,NYSE,,
+BK,Bank of New York Mellon Corp,The Bank of New York Mellon Cor,NYSE,,
+WM,Waste Management Inc,"Waste Management, Inc.",NYSE,,
+UPS,United Parcel Service Inc,"United Parcel Service, Inc.",NYSE,,
+PNC,PNC Financial Services Group Inc,"PNC Financial Services Group, I",NYSE,,
+CMI,Cummins Inc,Cummins Inc.,NYSE,,
+ICE,Intercontinental Exchange Inc,Intercontinental Exchange Inc.,NYSE,,
+USB,US Bancorp,U.S. Bancorp,NYSE,,
+NOW,ServiceNow Inc,"ServiceNow, Inc.",NYSE,,
+FCX,Freeport-McMoRan Inc,"Freeport-McMoRan, Inc.",NYSE,,
+WMB,Williams Companies Inc,"Williams Companies, Inc. (The)",NYSE,,
+JCI,Johnson Controls International PLC,Johnson Controls International ,NYSE,,
+NGG,National Grid PLC ADR,"National Grid Transco, PLC Nati",NYSE,,
+GD,General Dynamics Corp,General Dynamics Corporation,NYSE,,
+MRSH,Marsh & McLennan Companies Inc,Marsh,NYSE,,
+NOC,Northrop Grumman Corp,Northrop Grumman Corporation,NYSE,,
+AMT,American Tower Corp,American Tower Corporation (REI,NYSE,,
+SHW,Sherwin-Williams Co,Sherwin-Williams Company (The),NYSE,,
+SLB,SLB NV,SLB Limited,NYSE,,
+EPD,Enterprise Products Partners Units,Enterprise Products Partners L.,NYSE,,
+MCO,Moody's Corp,Moody's Corporation,NYSE,,
+ING,ING Groep NV ADR,"ING Group, N.V.",NYSE,,
+E,Eni SpA ADR,ENI S.p.A.,NYSE,,
+EMR,Emerson Electric Co,Emerson Electric Company,NYSE,,

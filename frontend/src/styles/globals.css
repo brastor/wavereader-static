@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── WaveReader Design Tokens ───────────────────────────────────── */
+:root {
+  --foreground: #171717;
+  --background: #ffffff;
+
+  /* Brand */
+  --wr-brand:           #2563eb;
+  --wr-brand-hover:     #1d4ed8;
+  --wr-brand-soft:      #dbeafe;
+  --wr-brand-bg:        #eff6ff;
+
+  /* Semantic: Direction */
+  --wr-bull:            #22c55e;
+  --wr-bull-light:      #bbf7d0;
+  --wr-bull-dark:       #15803d;
+  --wr-bull-bg:         #f0fdf4;
+
+  --wr-bear:            #ef4444;
+  --wr-bear-light:      #fecaca;
+  --wr-bear-dark:       #b91c1c;
+  --wr-bear-bg:         #fef2f2;
+
+  --wr-neutral:         #eab308;
+  --wr-neutral-light:   #fef9c3;
+  --wr-neutral-dark:    #a16207;
+  --wr-neutral-bg:      #fefce8;
+
+  /* Entry Grade */
+  --wr-grade-a:         #22c55e;
+  --wr-grade-b:         #3b82f6;
+  --wr-grade-c:         #eab308;
+  --wr-grade-d:         #ef4444;
+
+  /* Surfaces (light) */
+  --wr-bg:              #ffffff;
+  --wr-bg-muted:        #f9fafb;
+  --wr-surface:         #ffffff;
+  --wr-surface-alt:     #f3f4f6;
+  --wr-border:          #e5e7eb;
+  --wr-border-strong:   #d1d5db;
+  --wr-divider:         #f3f4f6;
+
+  /* Text (light) */
+  --wr-fg1:             #111827;
+  --wr-fg2:             #374151;
+  --wr-fg3:             #6b7280;
+  --wr-fg4:             #9ca3af;
+
+  /* Type */
+  --wr-font-sans:       -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                        "Noto Sans KR", "Helvetica Neue", Arial, sans-serif;
+  --wr-font-mono:       ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
+                        "Liberation Mono", monospace;
+
+  /* Radii */
+  --wr-radius-sm:       2px;
+  --wr-radius:          4px;
+  --wr-radius-lg:       8px;
+  --wr-radius-xl:       12px;
+  --wr-radius-2xl:      16px;
+  --wr-radius-full:     9999px;
+
+  /* Shadows */
+  --wr-shadow-sm:       0 1px 2px 0 rgba(0,0,0,0.05);
+  --wr-shadow-md:       0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.1);
+  --wr-shadow-lg:       0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -4px rgba(0,0,0,0.1);
+
+  /* Motion */
+  --wr-dur:             200ms;
+  --wr-ease:            cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground: #ededed;
+    --background: #0a0a0a;
+
+    --wr-bg:            #0a0a0a;
+    --wr-bg-muted:      #030712;
+    --wr-surface:       #111827;
+    --wr-surface-alt:   #1f2937;
+    --wr-border:        #1f2937;
+    --wr-border-strong: #374151;
+    --wr-divider:       #1f2937;
+
+    --wr-fg1:           #ffffff;
+    --wr-fg2:           #d1d5db;
+    --wr-fg3:           #9ca3af;
+    --wr-fg4:           #6b7280;
+
+    --wr-brand:         #3b82f6;
+    --wr-brand-soft:    #1e3a8a;
+    --wr-brand-bg:      #172554;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--wr-font-sans);
+  overflow-x: hidden;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .font-mono-nums {
+    font-family: var(--wr-font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
